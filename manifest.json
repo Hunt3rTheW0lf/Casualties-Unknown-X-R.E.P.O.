@@ -1,6 +1,6 @@
 {
     "name": "CasualtiesUnknownAudio",
-    "version_number": "1.0.0",
+    "version_number": "0.3.0",
     "website_url": "",
     "description": "Replaces damage, death, and fear audio clips.",
     "dependencies": [
