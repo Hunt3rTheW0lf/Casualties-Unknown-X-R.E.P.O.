@@ -1,1 +1,2 @@
-adding music for the radio at the shop (In the works)
+Radio Update: COMPLETE
+No planed updates yet, enjoy Version 0.3.0
