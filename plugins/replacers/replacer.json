@@ -1,5 +1,4 @@
-{
-  "replacements": [
+ { "replacements": [
     {
         "matches": [ 
 		        "*:Enemy Near 01", 
@@ -60,5 +59,199 @@
                     ]
                     
         }
-  ]
-}
+  
+
+  		,{
+			"matches": [
+				"*:shop radio02"
+			],
+
+			"sounds": [
+				{
+					"sound": "Begin Anew.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio02"
+			],
+
+			"sounds": [
+				{
+					"sound": "Digging From Afar.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio02"
+			],
+
+			"sounds": [
+				{
+					"sound": "Disturbing Discovery.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio03"
+			],
+
+			"sounds": [
+				{
+					"sound": "Droning Grays.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio03"
+			],
+
+			"sounds": [
+				{
+					"sound": "Gaze Into The Pit.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio04"
+			],
+
+			"sounds": [
+				{
+					"sound": "Its Chilly In Here.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio04"
+			],
+
+			"sounds": [
+				{
+					"sound": "Lab Testing.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio05"
+			],
+
+			"sounds": [
+				{
+					"sound": "Lush Descent.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio05"
+			],
+
+			"sounds": [
+				{
+					"sound": "Odd Place.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio06"
+			],
+
+			"sounds": [
+				{
+					"sound": "Proxy.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio06"
+			],
+
+			"sounds": [
+				{
+					"sound": "The Flora Is Moving.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio07"
+			],
+
+			"sounds": [
+				{
+					"sound": "The Unknown.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio07"
+			],
+
+			"sounds": [
+				{
+					"sound": "Theres Landmines In The Desert.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio07"
+			],
+
+			"sounds": [
+				{
+					"sound": "Thermal Shock.ogg"
+				}
+					
+			]
+		},
+		{
+			"matches": [
+				"*:shop radio08"
+			],
+
+			"sounds": [
+				{
+					"sound": "Trade.ogg"
+				}
+					
+			]
+		},
+{
+			"matches": [
+				"*:shop radio08"
+			],
+
+			"sounds": [
+				{
+					"sound": "What Have I Done.ogg"
+				}
+					
+			]
+		}	
+	]
+ }
