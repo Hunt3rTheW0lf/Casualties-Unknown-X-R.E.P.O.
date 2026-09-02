@@ -1,8 +1,12 @@
 {
-    "name": "CasualtiesUnknownAudio",
-    "version_number": "0.3.0",
-    "website_url": "",
-    "description": "Replaces damage, death, and fear audio clips.",
+    "namespace": "CasualtiesUnknown",
+    "name": "CasualtiesInREPO",
+    "version_number": "0.3.7",
+    "description": "Replaces damage, death, fear, and radio music. If you encounter any bugs or errors in the cmd prompt while playing you can notify me on my gmail, im also open to taking suggestions (Contact: huntersmodsteam@gmail.com) ",
     "dependencies": [
-    ]
-    }
+        "BepInEx-BepInExPack-5.4.2100",
+        "loaforc-loaforcsSoundAPI-2.0.12",
+            ],
+    "FullName": "CasualtiesUnknownPlusREPO",
+    "website_url": "https://github.com/Hunt3rTheW0lf/Casualties-Unknown-X-R.E.P.O./releases/tag/CasualtiesXREPO"
+}
